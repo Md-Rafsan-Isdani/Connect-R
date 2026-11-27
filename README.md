@@ -7,7 +7,7 @@ One mouse and keyboard across your Windows computers, plus remote screens on you
 Free · Windows 10/11 (64-bit) · no account · nothing leaves your network</p>
 
 <p align="center">
-  <a href="https://github.com/Md-Rafsan-Isdani/Connect-R/releases/latest/download/ConnectR-Setup.exe"><b>⬇ Download for Windows</b></a>
+  <a href="https://github.com/Md-Rafsan-Isdani/Connect-R/releases/download/v0.8.3/ConnectR-Setup-0.8.3.exe"><b>⬇ Download for Windows</b></a>
   &nbsp;·&nbsp;
   <a href="https://antiproton-technologies.vercel.app/connect-r">Guide and FAQ</a>
   &nbsp;·&nbsp;
@@ -32,7 +32,7 @@ Free · Windows 10/11 (64-bit) · no account · nothing leaves your network</p>
 
 ## Install
 
-1. Download **ConnectR-Setup.exe** from the link above and run it.
+1. Download **ConnectR-Setup-0.8.3.exe** from the link above and run it.
 2. **Windows will warn you. That's normal** for a new app, and it's safe from this page:
    - Browser says *"isn't commonly downloaded"* → click **⋯ → Keep → Keep anyway**.
    - Blue window *"Windows protected your PC"* → click **More info**, then **Run anyway**.
