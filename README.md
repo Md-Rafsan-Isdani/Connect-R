@@ -38,6 +38,7 @@ Free · Windows 10/11 (64-bit) · no account · nothing leaves your network</p>
    - Blue window *"Windows protected your PC"* → click **More info**, then **Run anyway**.
    - *"Do you want to allow this app to make changes?"* → **Yes** (the shield on the icon means it installs for the whole PC).
    - Firewall asks about Connect R → **Allow**.
+   - **Blocked completely?** Usually Smart App Control on Windows 11, or no *Run anyway* button: right-click the file → **Properties** → tick **Unblock**, or turn Smart App Control off in **Windows Security → App & browser control** while installing, then back on. Step-by-step: [If Windows won't let you install](https://antiproton-technologies.vercel.app/connect-r#blocked)
 3. Install Connect R on each PC and keep them on the same network. They find each other by themselves, or use **Connect with a code**.
 
 Full guide and troubleshooting: **https://antiproton-technologies.vercel.app/connect-r**
