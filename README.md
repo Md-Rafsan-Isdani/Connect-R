@@ -32,8 +32,12 @@ Free · Windows 10/11 (64-bit) · no account · nothing leaves your network</p>
 
 ## Install
 
-1. Download **ConnectR-Setup.exe** from the link above.
-2. Run it. If Windows SmartScreen shows "Windows protected your PC", click **More info → Run anyway**.
+1. Download **ConnectR-Setup.exe** from the link above and run it.
+2. **Windows will warn you. That's normal** for a new app, and it's safe from this page:
+   - Browser says *"isn't commonly downloaded"* → click **⋯ → Keep → Keep anyway**.
+   - Blue window *"Windows protected your PC"* → click **More info**, then **Run anyway**.
+   - *"Do you want to allow this app to make changes?"* → **Yes** (the shield on the icon means it installs for the whole PC).
+   - Firewall asks about Connect R → **Allow**.
 3. Install Connect R on each PC and keep them on the same network. They find each other by themselves, or use **Connect with a code**.
 
 Full guide and troubleshooting: **https://antiproton-technologies.vercel.app/connect-r**
