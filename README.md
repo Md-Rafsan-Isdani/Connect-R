@@ -32,14 +32,20 @@ Free · Windows 10/11 (64-bit) · no account · nothing leaves your network</p>
 
 ## Install
 
-1. Download **ConnectR-Setup-0.8.3.exe** from the link above and run it.
-2. **Windows will warn you. That's normal** for a new app, and it's safe from this page:
-   - Browser says *"isn't commonly downloaded"* → click **⋯ → Keep → Keep anyway**.
-   - Blue window *"Windows protected your PC"* → click **More info**, then **Run anyway**.
-   - *"Do you want to allow this app to make changes?"* → **Yes** (the shield on the icon means it installs for the whole PC).
-   - Firewall asks about Connect R → **Allow**.
-   - **Blocked completely?** Usually Smart App Control on Windows 11, or no *Run anyway* button: right-click the file → **Properties** → tick **Unblock**, or turn Smart App Control off in **Windows Security → App & browser control** while installing, then back on. Step-by-step: [If Windows won't let you install](https://antiproton-technologies.vercel.app/connect-r#blocked)
-3. Install Connect R on each PC and keep them on the same network. They find each other by themselves, or use **Connect with a code**.
+1. Download **ConnectR-Setup-0.8.3.exe** from the link above.
+2. **Windows 11: turn off Smart App Control first**, or Windows blocks the installer completely:
+   **Start → Windows Security → App & browser control → Smart App Control settings → Off**.
+3. Right-click the file → **Properties** → tick **Unblock** → **OK**.
+4. Open the file:
+   - *"Windows protected your PC"* → **More info → Run anyway**
+   - *"Allow this app to make changes?"* → **Yes**
+   - **Next → I Agree → Install → Finish**
+   - Firewall asks → **Allow**
+5. Turn Smart App Control back **On** (works on up-to-date Windows 11).
+6. Repeat on every PC, keep them on the same network, then click **Connect** on the Devices page.
+
+Browser says *"isn't commonly downloaded"*? Click **⋯ → Keep → Keep anyway**.
+More fixes: [If Windows won't let you install](https://antiproton-technologies.vercel.app/connect-r#blocked)
 
 Full guide and troubleshooting: **https://antiproton-technologies.vercel.app/connect-r**
 
